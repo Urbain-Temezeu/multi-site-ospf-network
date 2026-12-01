@@ -110,7 +110,6 @@ OSPF finds a new path automatically.
 
 ## Future Improvements
 
-**Project 3 – Network Security**
 - SSH instead of Telnet
 - Local AAA authentication
 - ACLs to control traffic between VLANs and sites
@@ -120,9 +119,10 @@ OSPF finds a new path automatically.
 - Dedicated native VLAN
 
 
-## Previous Project
+## Projects
 
-[Project 1 – Small Business Network](https://github.com/Urbain-Temezeu/small-business-network)
+1. [Small Business Network](https://github.com/Urbain-Temezeu/small-business-network)
+2. [Multi-Site OSPF Network](https://github.com/Urbain-Temezeu/multi-site-ospf-network)
 
 ## Author
 
